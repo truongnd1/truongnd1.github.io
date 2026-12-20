@@ -185,6 +185,8 @@ pagination:
 {% endif %}
     </li>
 
+    {% else %}
+    <li>No posts yet.</li>
     {% endfor %}
 
   </ul>
