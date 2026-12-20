@@ -38,6 +38,17 @@
   code={https://github.com/truongnd1/CTPD}
 }
 
+@article{nguyen2026route,
+  abbr={Preprint},
+  title={Route-and-Generate: {KL}-Regularized Router Improvement for Reasoning Routing in {LLMs}},
+  author={Nguyen, Tien-Phat and Nguyen, Truong and Le, Thanh-Thien and Phan, Hoang and Nguyen, Thien Huu and Van, Linh Ngo and Le, Trung},
+  journal={arXiv preprint arXiv:2610.30351},
+  year={2026},
+  arxiv={2610.30351},
+  pdf={https://arxiv.org/pdf/2610.30351},
+  abstract={Large language models often apply complex reasoning indiscriminately, leading to overthinking on simple tasks and underthinking on harder ones. We present Route-and-Generate (Rouge), a hierarchical training framework that enables LLMs to adaptively decide when and how much reasoning is required for each input. Our approach decouples reasoning effort allocation from answer generation by introducing a routing policy that allocates a fixed sampling budget across multiple reasoning formats, while the base model is optimized with GRPO using per-sample rewards. To promote efficient reasoning, we employ a rank-based reward that favors shorter correct solutions, and update the routing policy via a closed-form KL-regularized policy improvement step distilled into a neural router. This design encourages concise answers on easy problems while reserving longer reasoning for harder ones, achieving improved accuracy-efficiency trade-offs across multiple reasoning benchmarks.},
+}
+
 @article{ta-etal-2026-faid,
     abbr = {EACL},
     title = {{FAID}: {F}ine-grained {AI}-generated Text Detection using Multi-task Auxiliary and Multi-level Contrastive Learning},
